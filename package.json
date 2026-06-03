@@ -1,0 +1,11 @@
+{
+  "name": "tarea-3-ionic-app",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "start": "npx http-server . -c-1 -p 4173"
+  },
+  "devDependencies": {
+    "http-server": "^14.1.1"
+  }
+}
